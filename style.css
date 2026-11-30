@@ -2942,3 +2942,48 @@ body {
 * {
     -webkit-tap-highlight-color: transparent;
 }
+
+
+/* =========================
+   MOBILE VIEWPORT FIX
+========================= */
+
+@media (max-width: 700px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+    }
+
+    body {
+        touch-action: pan-y;
+    }
+
+    .site {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .world {
+        width: 100%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .scene {
+        position: relative;
+        left: auto;
+        right: auto;
+        margin-left: auto;
+        margin-right: auto;
+        transform: scale(0.58);
+        transform-origin: center center;
+    }
+}
