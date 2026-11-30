@@ -1,0 +1,1163 @@
+Bisa. Saya buatkan dulu **isi teks lengkapnya**, belum dibuat menjadi file `.txt`.
+
+```txt
+============================================================
+ORLROOM — PERSONAL HOMEPAGE
+============================================================
+
+Nama website:
+orlroom
+
+Jenis website:
+Personal Homepage / Personal Web Space
+
+Pemilik:
+Orlando
+
+Tahun:
+2026
+
+Teknologi:
+HTML
+CSS
+JavaScript
+PNG / WebP Assets
+
+============================================================
+1. TENTANG ORLROOM
+============================================================
+
+orlroom adalah personal homepage milik Orlando.
+
+Website ini bukan sekadar portfolio dan bukan website CV biasa.
+Konsep utamanya adalah membuat sebuah ruang kecil di internet
+yang terasa seperti "kamar digital" milik sendiri.
+
+Pengunjung tidak diarahkan untuk membaca banyak section seperti
+website portfolio pada umumnya.
+
+Sebaliknya, pengunjung dapat menjelajahi sebuah scene kecil
+yang berisi berbagai objek.
+
+Setiap objek mempunyai fungsi dan informasi yang berbeda.
+
+Contohnya:
+
+- Laptop       → Projects
+- Binder       → About / FAQ
+- Bag          → Archive
+- Plant        → Interests
+- Music        → Music
+- Character    → bagian visual utama
+- Carpet       → elemen dasar scene
+
+Konsep ini membuat website terasa seperti sebuah ruang pribadi
+yang bisa dijelajahi, bukan hanya halaman informasi biasa.
+
+
+============================================================
+2. TUJUAN WEBSITE
+============================================================
+
+Tujuan utama orlroom adalah:
+
+1. Menjadi homepage pribadi Orlando.
+2. Menampilkan informasi tentang diri sendiri.
+3. Menampilkan latar belakang pendidikan.
+4. Menampilkan pengalaman PKL.
+5. Menampilkan proyek yang pernah dikerjakan.
+6. Menampilkan skill dan software yang digunakan.
+7. Menampilkan minat dan hal-hal yang disukai.
+8. Menyediakan informasi kontak.
+9. Menjadi tempat untuk menyimpan informasi pribadi,
+   proyek, dokumen, dan berbagai hal lainnya.
+10. Membuat identitas pribadi yang lebih unik daripada
+    website portfolio biasa.
+
+
+============================================================
+3. KONSEP VISUAL
+============================================================
+
+Konsep visual orlroom menggunakan pendekatan:
+
+- Minimal
+- Personal
+- Handmade
+- Nostalgic
+- Retro web
+- Pixel / low-resolution visual
+- Sedikit terinspirasi dari personal homepage internet lama
+- Banyak whitespace
+- Tidak terlalu ramai
+- Tidak menggunakan desain dashboard modern
+- Tidak menggunakan banyak card besar
+- Tidak menggunakan tampilan corporate
+
+Halaman utama dibuat sederhana.
+
+Bagian tengah halaman menjadi fokus utama berupa scene
+kecil yang berisi carpet, character, dan berbagai objek.
+
+Objek-objek tersebut menjadi bagian dari navigasi website.
+
+
+============================================================
+4. STRUKTUR UTAMA WEBSITE
+============================================================
+
+Struktur utama website:
+
+orlroom/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+└── assets/
+    ├── carpet.png
+    ├── man.png
+    ├── laptop.png
+    ├── binder.png
+    ├── bag.png
+    ├── plant.png
+    └── music.png
+
+
+============================================================
+5. INDEX.HTML
+============================================================
+
+index.html merupakan struktur utama website.
+
+File ini berisi seluruh elemen yang ditampilkan pada halaman.
+
+Bagian utama HTML terdiri dari:
+
+1. HTML document
+2. Head
+3. Top bar
+4. World
+5. Scene
+6. Character
+7. Interactive objects
+8. Small windows
+9. Expanded windows
+10. Archive windows
+11. Footer
+12. JavaScript
+
+
+============================================================
+6. TOP BAR
+============================================================
+
+Bagian paling atas website berisi identitas sederhana.
+
+Contoh:
+
+orlroom
+
+personal homepage
+
+"orlroom" digunakan sebagai nama website.
+
+"personal homepage" menjelaskan bahwa website ini merupakan
+homepage pribadi.
+
+
+============================================================
+7. WORLD DAN SCENE
+============================================================
+
+Bagian utama website menggunakan struktur:
+
+.world
+└── .scene
+
+.world bertugas sebagai area utama tempat scene ditampilkan.
+
+.scene menjadi container utama untuk:
+
+- Carpet
+- Character
+- Laptop
+- Binder
+- Bag
+- Plant
+- Music
+- Small windows
+
+.scene menggunakan position relative sehingga objek dan
+window dapat ditempatkan menggunakan position absolute.
+
+
+============================================================
+8. CARPET
+============================================================
+
+File:
+
+assets/carpet.png
+
+Carpet merupakan dasar visual dari scene.
+
+Fungsinya bukan sebagai navigasi, tetapi sebagai area utama
+tempat objek dan character berada.
+
+Carpet menggunakan:
+
+pointer-events: none;
+
+agar tidak mengganggu interaksi objek lainnya.
+
+
+============================================================
+9. CHARACTER
+============================================================
+
+File:
+
+assets/man.png
+
+Character merupakan elemen visual utama dalam scene.
+
+Character tidak berfungsi sebagai tombol.
+
+Fungsinya adalah memberikan kesan bahwa scene tersebut
+merupakan sebuah ruang kecil yang mempunyai penghuni.
+
+Character ditempatkan menggunakan position absolute.
+
+
+============================================================
+10. LAPTOP
+============================================================
+
+File:
+
+assets/laptop.png
+
+Laptop merupakan objek interaktif.
+
+Ketika laptop diklik, website membuka sebuah small window.
+
+Laptop digunakan untuk bagian:
+
+PROJECTS
+
+Small window laptop mempunyai tampilan seperti browser kecil.
+
+Di dalamnya terdapat:
+
+- URL
+- navigation
+- page title
+- personal space
+- content area
+
+Small window tersebut kemudian dapat membuka expanded window.
+
+
+============================================================
+11. LAPTOP EXPANDED WINDOW
+============================================================
+
+Expanded laptop window merupakan bagian informasi yang lebih
+lengkap mengenai Orlando.
+
+Bagian ini berisi beberapa section:
+
+ABOUT
+PROJECTS
+SKILLS
+EXPERIENCE
+CONTACT
+
+
+============================================================
+12. ABOUT
+============================================================
+
+Bagian About memperkenalkan Orlando.
+
+Isi utamanya menjelaskan bahwa Orlando merupakan fresh graduate
+Building Modeling and Information Design (DPIB) dari
+Sleman, Indonesia.
+
+Bidang yang diminati meliputi:
+
+- Architecture
+- Architectural drawing
+- Web design
+- Web development
+- Digital projects
+
+Bagian ini menjelaskan bahwa website merupakan ruang pribadi
+dan bukan sekadar portfolio.
+
+
+============================================================
+13. PROJECTS
+============================================================
+
+Bagian Projects menampilkan proyek yang pernah dikerjakan.
+
+Project yang dicantumkan antara lain:
+
+1. Residential House — Swasana Type 65
+   Floor Plan · Architectural Drawing
+
+2. Villa Demak Ijo
+   Interior Details · Floor Plan
+
+3. Pos Satpam Musaba
+   Floor Plan · 3D Modeling
+
+4. Two-Storey Residential House — Tubagus
+   Floor Plan · Architectural Drawing
+
+5. SMK Muhammadiyah 1 Sleman
+   Building Documentation · Floor Plans
+
+6. Kios Renovation
+   Site Plan · Situation Plan
+
+7. Existing Land Measurement — SMKN 3 Yogyakarta
+   Existing Condition Survey · Measurement Documentation
+
+
+============================================================
+14. SKILLS
+============================================================
+
+Skill yang ditampilkan:
+
+- AutoCAD
+- SketchUp
+- Enscape
+- HTML
+- CSS
+- JavaScript
+
+Skill tersebut menggambarkan kombinasi kemampuan
+architectural drafting dan web development.
+
+
+============================================================
+15. EXPERIENCE
+============================================================
+
+Bagian Experience menjelaskan pengalaman PKL.
+
+Fokus pengalaman:
+
+PKL — Architectural Drafting & Building Documentation
+
+Aktivitas yang dilakukan meliputi:
+
+- Membuat floor plan
+- Membuat situation plan
+- Membuat site plan
+- Dokumentasi kondisi existing
+- Basic 3D modeling
+- Architectural drawing
+- Building documentation
+- Pengukuran kondisi existing
+
+Jenis proyek yang pernah dikerjakan antara lain:
+
+- Rumah tinggal
+- Villa
+- Pos satpam
+- Gedung sekolah
+- Renovasi
+- Pengukuran existing
+
+
+============================================================
+16. CONTACT
+============================================================
+
+Bagian Contact digunakan untuk menyediakan informasi kontak.
+
+Informasi yang tersedia:
+
+Email:
+benicorlcndo@gmail.com
+
+Phone:
++62895417676667
+
+Contact dibuat sebagai bagian dari expanded laptop window.
+
+
+============================================================
+17. BINDER
+============================================================
+
+File:
+
+assets/binder.png
+
+Binder merupakan objek interaktif.
+
+Ketika diklik, binder membuka small notebook window.
+
+Binder digunakan sebagai bagian:
+
+FAQ / ABOUT ORLROOM
+
+Small window binder mempunyai icon magnifying glass.
+
+Icon tersebut digunakan untuk membuka expanded binder window.
+
+
+============================================================
+18. EXPANDED BINDER
+============================================================
+
+Expanded binder berisi pertanyaan dan jawaban tentang:
+
+- Siapa Orlando?
+- Apa itu orlroom?
+- Mengapa website dibuat seperti ini?
+- Apa yang dikerjakan Orlando?
+- Website dibuat menggunakan apa?
+- Software apa yang digunakan?
+- Apakah website ini portfolio?
+- Bagaimana cara menghubungi Orlando?
+
+
+============================================================
+19. FAQ
+============================================================
+
+Contoh pertanyaan:
+
+q: who are u?
+
+Jawaban menjelaskan bahwa Orlando adalah orang di balik
+orlroom dan merupakan fresh graduate DPIB yang menyukai:
+
+- Architecture
+- Drawing
+- Design
+- Websites
+
+
+Pertanyaan lain:
+
+q: what is this place?
+
+Jawaban menjelaskan bahwa orlroom adalah personal space
+di internet.
+
+Website ini bukan portfolio biasa.
+
+Website dibuat sebagai ruang pribadi untuk menyimpan:
+
+- Informasi diri
+- Project
+- Hal yang sedang dipelajari
+- Random things
+- Berbagai informasi pribadi lainnya
+
+
+============================================================
+20. BAG
+============================================================
+
+File:
+
+assets/bag.png
+
+Bag digunakan sebagai akses menuju Archive.
+
+Ketika bag diklik, muncul preview kecil dengan isi:
+
+education
+experience
+certificates
+
+Small window mempunyai tombol:
+
+OPEN ARCHIVE →
+
+
+============================================================
+21. ARCHIVE
+============================================================
+
+Archive merupakan bagian untuk menyimpan informasi yang
+lebih terstruktur.
+
+Archive memiliki tiga folder:
+
+1. education
+2. experience
+3. certificates
+
+
+============================================================
+22. EDUCATION
+============================================================
+
+Folder education berisi informasi pendidikan.
+
+Institusi:
+
+SMK Negeri 3 Yogyakarta
+
+Jurusan:
+
+Desain Pemodelan dan Informasi Bangunan (DPIB)
+
+Field:
+
+Building Modeling & Information Design
+
+Focus:
+
+Architectural Drawing
+
+Tools:
+
+AutoCAD
+SketchUp
+Enscape
+
+
+============================================================
+23. EXPERIENCE ARCHIVE
+============================================================
+
+Folder experience berisi pengalaman PKL.
+
+Judul:
+
+PKL
+
+Bidang:
+
+Architectural Drafting & Building Documentation
+
+Work:
+
+- Floor Plans
+- Building Documentation
+- 3D Modeling
+- Site & Situation Plans
+
+
+============================================================
+24. CERTIFICATES
+============================================================
+
+Folder certificates digunakan untuk menyimpan informasi
+sertifikat dan dokumen.
+
+Bagian ini dapat dikembangkan di masa depan untuk menampilkan:
+
+- Sertifikat
+- Dokumen
+- Training
+- Workshop
+- Achievement
+- File PDF
+
+
+============================================================
+25. PLANT
+============================================================
+
+File:
+
+assets/plant.png
+
+Plant merupakan objek interaktif yang membuka:
+
+INTERESTS
+
+Bagian ini digunakan untuk menunjukkan hal-hal yang disukai
+atau diminati.
+
+Contohnya:
+
+- Architecture
+- Web development
+- Design
+- Digital projects
+
+Bagian ini dapat dikembangkan dengan menambahkan lebih banyak
+interest.
+
+
+============================================================
+26. MUSIC
+============================================================
+
+File:
+
+assets/music.png
+
+Music merupakan objek interaktif.
+
+Ketika diklik, muncul small window:
+
+music
+
+currently listening
+
+some music i keep around.
+
+Bagian ini dapat dikembangkan menjadi music player.
+
+Namun music mempunyai konsep tersendiri dan dapat dibuat
+berbeda dari bagian informasi lainnya.
+
+
+============================================================
+27. WINDOW SYSTEM
+============================================================
+
+Website menggunakan sistem window sederhana.
+
+Terdapat beberapa jenis window:
+
+1. Small Window
+2. Expanded Window
+3. Archive Window
+4. Archive Subwindow
+
+
+Small window muncul di sekitar scene.
+
+Expanded window digunakan untuk informasi yang lebih lengkap.
+
+Archive window digunakan untuk daftar folder.
+
+Archive subwindow digunakan untuk membuka isi masing-masing
+folder.
+
+
+============================================================
+28. INTERAKSI WINDOW
+============================================================
+
+Ketika sebuah objek diklik:
+
+1. JavaScript menerima event click.
+2. Window terkait dibuka.
+3. Window lain dapat ditutup terlebih dahulu.
+4. User dapat membaca informasi.
+5. Window dapat ditutup kembali.
+
+Klik di luar window digunakan untuk menutup window yang sedang
+terbuka.
+
+
+============================================================
+29. JAVASCRIPT
+============================================================
+
+script.js bertanggung jawab terhadap seluruh interaksi website.
+
+Fungsi utama JavaScript:
+
+- Membuka window
+- Menutup window
+- Membuka expanded window
+- Membuka archive
+- Membuka archive subwindow
+- Kembali dari archive subwindow
+- Menutup window ketika klik di luar
+- Menangani interaksi keyboard
+- Menangani object click
+
+
+============================================================
+30. OBJECT INTERACTION
+============================================================
+
+Object yang dapat diklik:
+
+Laptop
+Binder
+Bag
+Plant
+Music
+
+Masing-masing object mempunyai fungsi berbeda.
+
+Laptop:
+Projects / About / Skills / Experience / Contact
+
+Binder:
+FAQ / About orlroom
+
+Bag:
+Archive
+
+Plant:
+Interests
+
+Music:
+Music
+
+
+============================================================
+31. Z-INDEX
+============================================================
+
+Website menggunakan z-index untuk mengatur urutan objek.
+
+Contoh hierarchy:
+
+Character:
+z-index: 5
+
+Interactive objects:
+z-index: 10
+
+Small windows:
+z-index: 100
+
+Expanded windows:
+z-index: 9999
+
+Archive subwindows:
+z-index: 10001
+
+
+Tujuannya agar window dapat tampil di atas scene dan objek.
+
+
+============================================================
+32. CSS
+============================================================
+
+style.css digunakan untuk mengatur seluruh tampilan website.
+
+CSS bertanggung jawab terhadap:
+
+- Layout
+- Positioning
+- Typography
+- Colors
+- Borders
+- Shadows
+- Windows
+- Objects
+- Responsive layout
+- Hover state
+- Focus state
+- Archive UI
+
+
+============================================================
+33. POSITIONING
+============================================================
+
+Scene menggunakan:
+
+position: relative;
+
+Object menggunakan:
+
+position: absolute;
+
+Dengan sistem tersebut, object dapat ditempatkan berdasarkan
+persentase posisi scene.
+
+Contoh:
+
+laptop
+binder
+bag
+plant
+music
+
+masing-masing mempunyai posisi yang berbeda.
+
+
+============================================================
+34. OBJECT HOVER
+============================================================
+
+Object mempunyai efek hover yang sangat kecil.
+
+Tujuannya agar website tetap terasa sederhana.
+
+Hover tidak digunakan untuk menampilkan tooltip atau label.
+
+Object hanya sedikit bergerak ketika mouse berada di atasnya.
+
+
+============================================================
+35. ACCESSIBILITY
+============================================================
+
+Object interaktif menggunakan:
+
+role="button"
+
+dan:
+
+tabindex="0"
+
+Tujuannya agar object dapat dikenali sebagai elemen interaktif
+dan dapat menerima fokus keyboard.
+
+Focus-visible juga digunakan pada object.
+
+
+============================================================
+36. RESPONSIVE DESIGN
+============================================================
+
+Website dirancang agar scene dapat menyesuaikan ukuran layar.
+
+Container utama menggunakan:
+
+max-width
+
+dan:
+
+max-width: 92vw;
+
+sehingga scene tidak terlalu besar pada layar kecil.
+
+
+============================================================
+37. FOOTER
+============================================================
+
+Footer berisi:
+
+made by orlando
+
+2026
+
+Footer menjadi bagian paling bawah halaman.
+
+
+============================================================
+38. FILOSOFI WEBSITE
+============================================================
+
+orlroom dibuat berdasarkan konsep:
+
+"personal homepage sebagai ruang pribadi di internet."
+
+Website tidak mencoba menjadi website corporate.
+
+Tidak semua informasi harus ditampilkan sekaligus.
+
+Pengunjung dapat menemukan informasi dengan menjelajahi
+objek yang tersedia.
+
+Dengan demikian, website lebih terasa seperti sebuah ruang
+digital pribadi daripada halaman portfolio biasa.
+
+
+============================================================
+39. NAVIGASI
+============================================================
+
+Navigasi utama tidak menggunakan navbar besar.
+
+Sebagai gantinya, navigasi dilakukan melalui objek.
+
+Laptop:
+Project dan informasi profesional
+
+Binder:
+FAQ dan informasi personal
+
+Bag:
+Archive
+
+Plant:
+Interests
+
+Music:
+Music
+
+Pendekatan ini membuat navigasi menjadi bagian dari visual
+website.
+
+
+============================================================
+40. KONTEN YANG BISA DIKEMBANGKAN
+============================================================
+
+Website masih dapat dikembangkan.
+
+Beberapa kemungkinan fitur:
+
+- Gallery
+- Blog
+- Guestbook
+- Now page
+- Reading list
+- Social links
+- Spotify / music player
+- Project detail pages
+- Certificate viewer
+- PDF viewer
+- Image gallery
+- Timeline
+- Webring
+- Link collection
+- Personal notes
+- Digital bookshelf
+- Contact form
+- Custom cursor
+- Day/night mode
+
+
+============================================================
+41. ASSET
+============================================================
+
+Asset utama:
+
+carpet.png
+man.png
+laptop.png
+binder.png
+bag.png
+plant.png
+music.png
+
+Asset tersebut menjadi visual utama dari scene.
+
+Semua asset dapat diganti atau diperbarui tanpa harus
+mengubah struktur JavaScript selama class dan struktur
+HTML tetap sama.
+
+
+============================================================
+42. CARA KERJA WEBSITE SECARA KESELURUHAN
+============================================================
+
+Ketika pengunjung membuka website:
+
+1. Browser membaca index.html.
+2. HTML membuat struktur halaman.
+3. style.css mengatur tampilan.
+4. Scene ditampilkan di tengah halaman.
+5. Asset gambar dimuat dari folder assets.
+6. script.js dijalankan.
+7. JavaScript mengaktifkan event pada setiap object.
+
+Kemudian pengunjung dapat:
+
+Klik Laptop
+→ membuka Projects window
+→ membuka expanded information.
+
+Klik Binder
+→ membuka FAQ
+→ membuka expanded FAQ.
+
+Klik Bag
+→ membuka Archive
+→ memilih Education / Experience / Certificates.
+
+Klik Plant
+→ membuka Interests.
+
+Klik Music
+→ membuka Music window.
+
+
+============================================================
+43. STRUKTUR DATA INFORMASI
+============================================================
+
+Informasi personal:
+
+Name:
+Orlando
+
+Location:
+Sleman, Indonesia
+
+Education:
+SMK Negeri 3 Yogyakarta
+
+Major:
+Desain Pemodelan dan Informasi Bangunan (DPIB)
+
+Main field:
+Building Modeling & Information Design
+
+
+============================================================
+44. SOFTWARE DAN TEKNOLOGI
+============================================================
+
+Architectural / Design:
+
+AutoCAD
+SketchUp
+Enscape
+
+Web Development:
+
+HTML
+CSS
+JavaScript
+
+Development Environment:
+
+VS Code
+Web Browser
+
+
+============================================================
+45. GAYA KONTEN
+============================================================
+
+Bahasa yang digunakan di website cenderung:
+
+- Personal
+- Santai
+- Tidak terlalu formal
+- Tidak terlalu corporate
+- Sederhana
+- Sedikit playful
+
+Tujuannya agar website terasa seperti benar-benar dibuat
+oleh seseorang untuk dirinya sendiri.
+
+
+============================================================
+46. PRINSIP DESAIN
+============================================================
+
+Prinsip utama orlroom:
+
+1. Simple
+2. Personal
+3. Interactive
+4. Handmade
+5. Exploratory
+6. Minimal
+7. Tidak berlebihan
+8. Tidak terlalu banyak card
+9. Tidak terlalu banyak animasi
+10. Konten tetap mudah dibaca
+
+
+============================================================
+47. HAL YANG SEBAIKNYA DIHINDARI
+============================================================
+
+Website sebaiknya tidak berubah menjadi:
+
+- Dashboard
+- Corporate website
+- Portfolio template biasa
+- Landing page SaaS
+- Website penuh gradient
+- Website penuh glassmorphism
+- UI dengan terlalu banyak card
+- Scene 3D realistis
+- Tampilan terlalu modern sampai kehilangan karakter
+- Animasi berlebihan
+
+
+============================================================
+48. IDENTITAS ORLROOM
+============================================================
+
+orlroom bukan hanya nama website.
+
+Nama tersebut merepresentasikan:
+
+"Orlando's room"
+
+atau sebuah ruang pribadi milik Orlando di internet.
+
+Website menjadi tempat untuk menyimpan identitas,
+karya, pengalaman, minat, dan berbagai hal lainnya.
+
+
+============================================================
+49. STATUS WEBSITE
+============================================================
+
+Website saat ini merupakan personal homepage yang masih
+dalam tahap pengembangan.
+
+Struktur dasar sudah tersedia:
+
+- Scene
+- Character
+- Interactive objects
+- Laptop
+- Binder
+- Bag
+- Plant
+- Music
+- Windows
+- Archive
+- Education
+- Experience
+- Certificates
+- Footer
+
+Pengembangan berikutnya dapat difokuskan pada:
+
+- Penyempurnaan visual
+- Penambahan konten
+- Penyempurnaan animasi
+- Responsive design
+- Music functionality
+- Project detail
+- Gallery
+- Social links
+- Certificate documents
+
+
+============================================================
+50. RINGKASAN
+============================================================
+
+orlroom adalah personal homepage interaktif milik Orlando.
+
+Website menggunakan konsep sebuah ruang digital kecil
+yang dapat dijelajahi melalui objek.
+
+Berbeda dari portfolio biasa, informasi tidak hanya disusun
+dalam bentuk section dan card.
+
+Pengunjung dapat mengklik objek untuk menemukan informasi.
+
+Laptop digunakan untuk informasi profesional.
+
+Binder digunakan untuk FAQ dan informasi personal.
+
+Bag digunakan sebagai archive.
+
+Plant digunakan untuk interests.
+
+Music digunakan untuk music.
+
+Website dibuat menggunakan HTML, CSS, dan JavaScript tanpa
+framework besar.
+
+Struktur website dibuat sederhana agar mudah dikembangkan
+dan dipelihara.
+
+Tujuan akhirnya adalah membuat sebuah personal homepage yang
+terasa unik, personal, sederhana, dan benar-benar mencerminkan
+pemiliknya.
+
+============================================================
+END OF ORLROOM DOCUMENTATION
+============================================================
+```
