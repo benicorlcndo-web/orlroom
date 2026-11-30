@@ -10,11 +10,13 @@ html,
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
 body {
     min-height: 100vh;
     background: #ffffff;
+    touch-action: manipulation;
 }
 
 .site {
@@ -23,6 +25,11 @@ body {
     margin: 0 auto;
     display: flex;
     flex-direction: column;
+}
+
+/* Fix mobile tap highlight */
+* {
+    -webkit-tap-highlight-color: transparent;
 }
 
 /* =========================
